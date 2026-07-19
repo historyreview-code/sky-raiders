@@ -46,7 +46,7 @@ def run_checks():
          r'pygame\.mixer\.pre_init\(22050',
          "mixer.pre_init 已提前到模块顶层，pygame.init() 之前"),
         ("✅ Boss 战后刷怪 (修复 #1)",
-         r'self\.boss_pending\s*=\s*False.*?self\.wave_t\s*=\s*0\.0',
+         r'self\.boss_pending\s*=\s*False[\s\S]{0,80}?self\.wave_t\s*=\s*0\.0',
          "boss_defeated() 中 boss_pending 复位、wave_t 归零"),
         ("✅ 复活无敌 (修复 #5)",
          r'self\.invuln\s*=\s*2\.5',
