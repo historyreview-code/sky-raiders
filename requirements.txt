@@ -1,0 +1,4 @@
+# Sky Raiders 运行时依赖
+# pygame 在 Railway 上不需要（仅在本地运行游戏时需要）
+pygame-ce>=2.5
+numpy>=1.24
